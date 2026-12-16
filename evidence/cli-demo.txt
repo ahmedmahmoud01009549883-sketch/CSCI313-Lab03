@@ -1,0 +1,6 @@
+Python Calculator
+Supported operations: +, -, *, /
+Type 'exit' to quit.
+Enter operation (+, -, *, /): Enter first number: Enter second number: Result: 8.0
+Enter operation (+, -, *, /): Enter first number: Enter second number: Error: float division by zero
+Enter operation (+, -, *, /): Goodbye!

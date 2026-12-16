@@ -1,0 +1,35 @@
+Python 3.13.5
+
+$ python -m compileall -q calculator.py tests
+Compilation exit status: 0
+
+$ python -m unittest discover -s tests -v
+test_addition_decimal_numbers (test_calculator.TestCalculator.test_addition_decimal_numbers) ... ok
+test_addition_negative_numbers (test_calculator.TestCalculator.test_addition_negative_numbers) ... ok
+test_addition_positive_and_negative (test_calculator.TestCalculator.test_addition_positive_and_negative) ... ok
+test_addition_positive_numbers (test_calculator.TestCalculator.test_addition_positive_numbers) ... ok
+test_addition_with_zero (test_calculator.TestCalculator.test_addition_with_zero) ... ok
+test_boolean_operand_raises_error (test_calculator.TestCalculator.test_boolean_operand_raises_error) ... ok
+test_division_by_zero_raises_error (test_calculator.TestCalculator.test_division_by_zero_raises_error) ... ok
+test_division_decimal_result (test_calculator.TestCalculator.test_division_decimal_result) ... ok
+test_division_exact_result (test_calculator.TestCalculator.test_division_exact_result) ... ok
+test_division_negative_number (test_calculator.TestCalculator.test_division_negative_number) ... ok
+test_empty_operation_raises_error (test_calculator.TestCalculator.test_empty_operation_raises_error) ... ok
+test_multiplication_decimal_numbers (test_calculator.TestCalculator.test_multiplication_decimal_numbers) ... ok
+test_multiplication_negative_numbers (test_calculator.TestCalculator.test_multiplication_negative_numbers) ... ok
+test_multiplication_positive_numbers (test_calculator.TestCalculator.test_multiplication_positive_numbers) ... ok
+test_multiplication_with_zero (test_calculator.TestCalculator.test_multiplication_with_zero) ... ok
+test_none_operand_raises_error (test_calculator.TestCalculator.test_none_operand_raises_error) ... ok
+test_string_operand_raises_error (test_calculator.TestCalculator.test_string_operand_raises_error) ... ok
+test_subtraction_decimal_numbers (test_calculator.TestCalculator.test_subtraction_decimal_numbers) ... ok
+test_subtraction_negative_numbers (test_calculator.TestCalculator.test_subtraction_negative_numbers) ... ok
+test_subtraction_positive_numbers (test_calculator.TestCalculator.test_subtraction_positive_numbers) ... ok
+test_subtraction_result_is_negative (test_calculator.TestCalculator.test_subtraction_result_is_negative) ... ok
+test_subtraction_with_zero (test_calculator.TestCalculator.test_subtraction_with_zero) ... ok
+test_unsupported_operation_raises_error (test_calculator.TestCalculator.test_unsupported_operation_raises_error) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.001s
+
+OK
+Test exit status: 0
